@@ -1,9 +1,9 @@
 <h1 align="center">Gabriel Brasil</h1>
 
-<h3 align="center">Desenvolvedor Full Stack · Analista de Sistemas</h3>
+<h3 align="center">🛒 Repositor Full Stack | Atacadão</h3>
 
 <p align="center">
-  React · TypeScript · Python · FastAPI · APIs REST · Automação
+  Git Push · Git Pull · Estoque · Gôndolas · Reposição em produção
 </p>
 
 <p align="center">
@@ -21,6 +21,8 @@
     <img src="https://img.shields.io/badge/Email-Contato-0D1117?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Email" />
   </a>
 </p>
+
+<p align="center"><strong>De repositórios para reposição. O importante é continuar dando push.</strong><br><sub>Modo meme ativado. O perfil profissional continua abaixo.</sub></p>
 
 ## 👋 Sobre mim
 
